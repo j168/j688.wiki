@@ -1,6 +1,6 @@
   ✪✪ **下载免费翻墙软件，方便又快速** ✪✪
 <body>
-     <table border="0" width="200%" align=center" bordercolor="gold">
+     <table border="0" width="200%" align=center" >
   <tr>
 	<td></td>
 	<td>安卓版</td>
